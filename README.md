@@ -1,3 +1,7 @@
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="LeetCode Solutions — C++ problem-solving collection">
+</h1>
+
 <p align="center">
 
   <!-- Core -->
@@ -23,8 +27,6 @@
   ![Open Source Love](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red?style=for-the-badge)
 
 </p>
-
-<h1 align="center">LeetCode Solutions</h1>
 
 <p align="center">
   <em>Clean, well-structured C++ solutions to classic LeetCode problems. Covering arrays, strings, math, dynamic programming, and more.</em>
@@ -166,4 +168,4 @@ leetcode-solutions/
 
 
 
-<p align="center">Made with ❤ by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
+<p align="center">Made with 🧡 by <a href="https://github.com/H0NEYP0T-466">H0NEYP0T-466</a></p>
