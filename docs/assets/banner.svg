@@ -1,6 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc"><title id="title">LeetCode Solutions</title><desc id="desc">Example C++ Two Sum solution, highlighting the array positions for two and seven to produce index pair zero and one.</desc>
-<rect width="1200" height="360" rx="18" fill="#171b22"/><path d="M0 0H1200V7H0Z" fill="#ffb444"/>
-<g font-family="Arial, sans-serif"><text x="47" y="60" font-size="57" font-weight="700" fill="#f7f9fc">LeetCode Solutions</text><text x="1150" y="56" font-size="24" fill="#ffba55" text-anchor="end">C++ PRACTICE</text></g>
-<g transform="translate(44 98)" font-family="monospace"><rect width="510" height="222" rx="12" fill="#202732" stroke="#394657" stroke-width="2"/><rect width="510" height="38" rx="12" fill="#2a3543"/><circle cx="20" cy="19" r="5" fill="#f67d6c"/><circle cx="39" cy="19" r="5" fill="#ffba55"/><circle cx="58" cy="19" r="5" fill="#78d6ab"/><text x="84" y="26" font-size="19" fill="#cfdae7">Two Sum.c++ · excerpt</text><g font-size="20"><text x="20" y="74" fill="#bfaefd">for</text><text x="66" y="74" fill="#e4ebf4">(int i=0; i&lt;nums.size(); i++)</text><text x="38" y="108" fill="#bfaefd">for</text><text x="84" y="108" fill="#e4ebf4">(int j=i+1; ...)</text><text x="58" y="143" fill="#f0ba6e">if</text><text x="88" y="143" fill="#e4ebf4">(nums[i]+nums[j]==target)</text><text x="74" y="177" fill="#88dbaf">result.push_back(i);</text><text x="74" y="204" fill="#88dbaf">result.push_back(j);</text></g></g>
-<g font-family="Arial,sans-serif" text-anchor="middle"><text x="861" y="128" fill="#ffb444" font-size="25" font-weight="bold">TARGET = 9</text><g fill="#384151" stroke="#6d8297"><rect x="607" y="160" width="118" height="78" rx="9"/><rect x="740" y="160" width="118" height="78" rx="9"/><rect x="873" y="160" width="118" height="78" rx="9"/><rect x="1006" y="160" width="118" height="78" rx="9"/></g><g fill="#ffcf79" stroke="#ffb444" stroke-width="3"><rect x="607" y="160" width="118" height="78" rx="9"/><rect x="740" y="160" width="118" height="78" rx="9"/></g><g font-size="42" font-weight="bold"><text x="666" y="213" fill="#202732">2</text><text x="799" y="213" fill="#202732">7</text><text x="932" y="213" fill="#d9e1eb">11</text><text x="1065" y="213" fill="#d9e1eb">15</text></g><path d="M666 238v34h133v-34" stroke="#ffb444" stroke-width="3" fill="none"/><text x="733" y="306" fill="#ffcf79" font-size="28" font-weight="bold">[0, 1]</text><text x="1010" y="306" fill="#a2b6c7" font-size="19">illustrative input</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">LeetCode Solutions</title><desc id="d">A pair of interlocking amber and graphite puzzle tiles evokes algorithmic problem solving.</desc>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#292a2e"/><stop offset="1" stop-color="#141518"/></linearGradient>
+<linearGradient id="amber" x2=".7" y2="1"><stop stop-color="#ffe49a"/><stop offset=".42" stop-color="#f8ac38"/><stop offset="1" stop-color="#aa621f"/></linearGradient>
+<linearGradient id="dark" x2="1" y2="1"><stop stop-color="#92a2b5"/><stop offset="1" stop-color="#323d4a"/></linearGradient>
+</defs>
+<rect width="1200" height="300" rx="26" fill="url(#bg)"/>
+<g transform="translate(1010 153) rotate(-16)">
+<path d="M-91-93H33V-47C77-70 87 1 33-9V72H-91V27C-128 43-143-17-91-19Z" fill="#08090a" transform="translate(7 12)"/>
+<path d="M-91-93H33V-47C77-70 87 1 33-9V72H-91V27C-128 43-143-17-91-19Z" fill="url(#dark)" stroke="#a6adba" stroke-width="2"/>
+<path d="M-225-93H-91V-19C-143-17-128 43-91 27V72H-225V27C-267 49-276-21-225-17Z" fill="#71441d" transform="translate(0 13)"/>
+<path d="M-225-93H-91V-19C-143-17-128 43-91 27V72H-225V27C-267 49-276-21-225-17Z" fill="url(#amber)" stroke="#ffde92" stroke-width="2"/>
+<path d="M-181-20H-138M-159-42V2" stroke="#563b20" stroke-width="8" stroke-linecap="round"/><path d="M-54-16H-15" stroke="#e7eef0" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="800"><text x="65" y="119" font-size="77" fill="#fff3de" letter-spacing="-4">LeetCode</text><text x="64" y="193" font-size="77" fill="#ffb43c" letter-spacing="-4">Solutions</text></g>
+<text x="66" y="241" font-family="Arial,sans-serif" font-size="26" fill="#c2c7cd">One problem at a time.</text>
 </svg>
