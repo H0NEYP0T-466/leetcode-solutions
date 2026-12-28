@@ -1,18 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
-<title id="t">LeetCode Solutions</title><desc id="d">A pair of interlocking amber and graphite puzzle tiles evokes algorithmic problem solving.</desc>
-<defs>
-<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#292a2e"/><stop offset="1" stop-color="#141518"/></linearGradient>
-<linearGradient id="amber" x2=".7" y2="1"><stop stop-color="#ffe49a"/><stop offset=".42" stop-color="#f8ac38"/><stop offset="1" stop-color="#aa621f"/></linearGradient>
-<linearGradient id="dark" x2="1" y2="1"><stop stop-color="#92a2b5"/><stop offset="1" stop-color="#323d4a"/></linearGradient>
-</defs>
-<rect width="1200" height="300" rx="26" fill="url(#bg)"/>
-<g transform="translate(1010 153) rotate(-16)">
-<path d="M-91-93H33V-47C77-70 87 1 33-9V72H-91V27C-128 43-143-17-91-19Z" fill="#08090a" transform="translate(7 12)"/>
-<path d="M-91-93H33V-47C77-70 87 1 33-9V72H-91V27C-128 43-143-17-91-19Z" fill="url(#dark)" stroke="#a6adba" stroke-width="2"/>
-<path d="M-225-93H-91V-19C-143-17-128 43-91 27V72H-225V27C-267 49-276-21-225-17Z" fill="#71441d" transform="translate(0 13)"/>
-<path d="M-225-93H-91V-19C-143-17-128 43-91 27V72H-225V27C-267 49-276-21-225-17Z" fill="url(#amber)" stroke="#ffde92" stroke-width="2"/>
-<path d="M-181-20H-138M-159-42V2" stroke="#563b20" stroke-width="8" stroke-linecap="round"/><path d="M-54-16H-15" stroke="#e7eef0" stroke-width="8" stroke-linecap="round"/>
-</g>
-<g font-family="Arial,Helvetica,sans-serif" font-weight="800"><text x="65" y="119" font-size="77" fill="#fff3de" letter-spacing="-4">LeetCode</text><text x="64" y="193" font-size="77" fill="#ffb43c" letter-spacing="-4">Solutions</text></g>
-<text x="66" y="241" font-family="Arial,sans-serif" font-size="26" fill="#c2c7cd">One problem at a time.</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>LeetCode Solutions</title><desc>Two Sum finds 2 and 7 at indices zero and one for a target of nine.</desc>
+<path fill="#232327" d="M0 0h1200v300H0z"/>
+<text x="42" y="142" font-family="Arial,sans-serif" font-weight="bold" font-size="68" letter-spacing="-3" fill="white">LeetCode Solutions</text>
+<text x="47" y="207" font-family="monospace" font-size="32" fill="#ffbc55">C++ / Two Sum</text>
+<g font-family="monospace" text-anchor="middle">
+<path fill="#ffbc55" d="M705 96h99v99h-99zM817 96h99v99h-99z"/>
+<path fill="#494950" d="M929 96h99v99h-99zM1041 96h99v99h-99z"/>
+<g font-size="50" fill="#232327"><text x="754" y="163">2</text><text x="866" y="163">7</text>
+<text x="978" y="163" fill="white">11</text><text x="1090" y="163" fill="white">15</text></g>
+<path stroke="#ffbc55" stroke-width="4" fill="none" d="M754 84V61h112v23"/>
+<text x="923" y="248" fill="#fff" font-size="32">Target = 9</text>
+</g></svg>
